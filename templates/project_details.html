@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Project Detail Page - Fintech Dashboard</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-50 antialiased overflow-x-hidden transition-colors duration-200">
+<div class="relative flex flex-col min-h-screen w-full">
+<!-- Sticky Navigation Bar -->
+<header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200 dark:border-slate-800 bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md px-6 py-4 md:px-10 lg:px-40">
+<div class="flex items-center gap-4">
+<a class="flex items-center gap-3 text-slate-900 dark:text-slate-50 hover:opacity-80 transition-opacity" href="../index.html">
+<div class="size-8 flex items-center justify-center rounded-lg bg-primary text-white">
+<span class="material-symbols-outlined text-xl">design_services</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-tight hidden sm:block">John Andrei</h2>
+</a>
+</div>
+<nav class="flex items-center gap-4 md:gap-8">
+<a class="text-slate-600 dark:text-slate-300 text-sm font-medium hover:text-primary dark:hover:text-primary transition-colors flex items-center gap-1" href="projects.html">
+<span class="material-symbols-outlined text-[18px]">grid_view</span>
+<span class="hidden sm:inline">Projects</span>
+</a>
+<a class="text-slate-600 dark:text-slate-300 text-sm font-medium hover:text-primary dark:hover:text-primary transition-colors" href="Aboutme.html">About</a>
+<button class="flex items-center justify-center overflow-hidden rounded-lg h-9 px-4 bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-sm font-bold transition-transform hover:scale-105">
+<span class="truncate">Contact</span>
+</button>
+</nav>
+</header>
+<!-- Main Content Wrapper -->
+<main class="flex flex-col flex-1 items-center w-full">
+<!-- Hero Section -->
+<section class="w-full max-w-[1200px] px-4 md:px-10 lg:px-20 py-8 md:py-12">
+<div class="relative overflow-hidden rounded-2xl md:rounded-3xl h-[500px] md:h-[600px] w-full group">
+<!-- Background Image with Overlay -->
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Abstract visualization of financial data streams on a dark background" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAx1-dEKCwBEJsnxOVPcB5140Y0FTbpGaHuMagT5Qnme8vF7wnzcysF9OPr8npJJt6iZWuxeaeaHfGVzU5qvUNn9BGUSBK2hnlExEMzITy0cFsINeCQ03D2u7vIXH_oaFzWBYAZ1TRw4kpZeFqEEedyMazR8pVHtq6TaMiP17qoitnYttg4Fk4NPLPWQmfX0bFwZCZLSs10gur_fQcTVWa8OOL2f0oLeY0JxDV2lr-i-PPXIHRHEUT7o4zLX55mWWXh8YDGa57azb8");'>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/60 to-transparent opacity-90"></div>
+<!-- Hero Content -->
+<div class="absolute bottom-0 left-0 w-full p-8 md:p-12 lg:p-16 flex flex-col items-start gap-4 md:gap-6">
+<div class="flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 backdrop-blur-md border border-white/20">
+<span class="material-symbols-outlined text-white text-sm">verified</span>
+<span class="text-white text-xs font-semibold uppercase tracking-wider">Case Study</span>
+</div>
+<h1 class="text-white text-4xl md:text-5xl lg:text-6xl font-black leading-tight tracking-tight max-w-3xl">
+                            Fintech Dashboard Redesign
+                        </h1>
+<p class="text-slate-200 text-base md:text-lg font-normal max-w-2xl leading-relaxed">
+                            Modernizing financial data visualization for enterprise clients to improve accessibility and decision-making speed.
+                        </p>
+<div class="flex gap-4 mt-2">
+<button class="flex items-center justify-center gap-2 h-12 px-6 rounded-lg bg-primary hover:bg-primary/90 text-white text-base font-bold transition-all shadow-lg shadow-primary/30">
+<span>View Live Prototype</span>
+<span class="material-symbols-outlined text-sm">arrow_outward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Project Metadata Grid -->
+<section class="w-full max-w-[960px] px-6 md:px-10 py-8">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-12 border-y border-slate-200 dark:border-slate-800 py-8">
+<div class="flex flex-col gap-2">
+<span class="text-slate-500 dark:text-slate-400 text-xs font-semibold uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">business</span> Client
+                        </span>
+<p class="text-slate-900 dark:text-slate-50 text-sm md:text-base font-medium">Global Fintech Corp</p>
+</div>
+<div class="flex flex-col gap-2">
+<span class="text-slate-500 dark:text-slate-400 text-xs font-semibold uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">schedule</span> Timeline
+                        </span>
+<p class="text-slate-900 dark:text-slate-50 text-sm md:text-base font-medium">3 Months (2023)</p>
+</div>
+<div class="flex flex-col gap-2">
+<span class="text-slate-500 dark:text-slate-400 text-xs font-semibold uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">person</span> Role
+                        </span>
+<p class="text-slate-900 dark:text-slate-50 text-sm md:text-base font-medium">Lead Product Designer</p>
+</div>
+<div class="flex flex-col gap-2">
+<span class="text-slate-500 dark:text-slate-400 text-xs font-semibold uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">code</span> Stack
+                        </span>
+<p class="text-slate-900 dark:text-slate-50 text-sm md:text-base font-medium">Figma, React, D3.js</p>
+</div>
+</div>
+</section>
+<!-- Narrative: The Challenge -->
+<section class="w-full max-w-[800px] px-6 py-10 flex flex-col gap-6">
+<div class="flex flex-col gap-4">
+<div class="size-12 rounded-full bg-primary/10 flex items-center justify-center text-primary mb-2">
+<span class="material-symbols-outlined">flag</span>
+</div>
+<h2 class="text-slate-900 dark:text-white text-3xl font-bold leading-tight tracking-tight">The Challenge</h2>
+<p class="text-slate-600 dark:text-slate-300 text-lg leading-relaxed">
+                        The legacy dashboard was cluttered with over 50 data points on a single screen, leading to cognitive overload for users. The primary challenge was to simplify these complex financial data streams into an interface that was accessible to non-expert users without sacrificing the granular detail required by power users (analysts and traders).
+                    </p>
+<p class="text-slate-600 dark:text-slate-300 text-lg leading-relaxed">
+                        User interviews revealed that 60% of users were exporting data to Excel because the platform's visualization tools were too difficult to configure.
+                    </p>
+</div>
+</section>
+<!-- Large Visual Break -->
+<section class="w-full max-w-[1200px] px-4 md:px-10 py-10">
+<div class="bg-slate-100 dark:bg-slate-800 rounded-xl overflow-hidden shadow-sm border border-slate-200 dark:border-slate-700">
+<img alt="High fidelity mockup of the dashboard interface on a laptop screen" class="w-full h-auto object-cover max-h-[700px]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxbbqrtQTzeNObFB_C23PwMp9eIfGZNT3BLGVoQduWdtGs9mm_Nn50XuJzspEDMlYMElefXlnKhpdMLXKZLGAqjroIdE8NcRBEQ2nic4uW1a6LpedaUra8a89o4UgF2_dFNGmfYdW11FRpWFUcxaGo7aRonTB6Nu8xUFlp6dBh2edNOab82bdrj6afH4NfVlaYeLdyV-HzcVVDJxajCZq9BX8XYbpDzxgs5nyGnJiE4RDBSmCMSagOI8U8FyObv0udPDQ7MkqQpsY"/>
+<div class="p-4 text-center">
+<p class="text-slate-500 dark:text-slate-400 text-sm italic">Existing workflow audit and pain point mapping</p>
+</div>
+</div>
+</section>
+<!-- Narrative: The Solution -->
+<section class="w-full max-w-[800px] px-6 py-10 flex flex-col gap-6">
+<div class="flex flex-col gap-4">
+<div class="size-12 rounded-full bg-primary/10 flex items-center justify-center text-primary mb-2">
+<span class="material-symbols-outlined">lightbulb</span>
+</div>
+<h2 class="text-slate-900 dark:text-white text-3xl font-bold leading-tight tracking-tight">The Solution</h2>
+<p class="text-slate-600 dark:text-slate-300 text-lg leading-relaxed">
+                        We adopted a modular widget-based architecture. This allowed users to customize their workspace based on their specific role. We introduced a "Smart Summary" ribbon at the top of the dashboard that uses natural language processing to highlight critical market anomalies, reducing the time to insight by approximately 40%.
+                    </p>
+<ul class="flex flex-col gap-3 mt-2">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-1">check_circle</span>
+<span class="text-slate-600 dark:text-slate-300 text-lg">Customizable widget grid for personalized workflows.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-1">check_circle</span>
+<span class="text-slate-600 dark:text-slate-300 text-lg">Dark mode by default to reduce eye strain during long trading sessions.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-1">check_circle</span>
+<span class="text-slate-600 dark:text-slate-300 text-lg">Implemented accessible color palettes for data visualization (color-blind friendly).</span>
+</li>
+</ul>
+</div>
+</section>
+<!-- Image Gallery / Visuals -->
+<section class="w-full max-w-[1200px] px-4 md:px-10 py-10 pb-20">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="flex flex-col gap-4">
+<div class="bg-slate-100 dark:bg-slate-800 rounded-xl overflow-hidden aspect-[4/3] border border-slate-200 dark:border-slate-700 group cursor-zoom-in">
+<img alt="Mobile responsive view of the dashboard application" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBr-k6XUkBYehTJ--06Y3LCtXsgVds13CiL5XKLvybnidMEPVpJviGKZ3us34bGPdeUmewMU6qwIft4VPdKtdYIBQh0hRsLrQug_hVTZ056rbNux5sRmjEJQygqkRn4zfhlEpDWLmXUmzxAYg8ydLfYlMkicHZzZkWRTsMH12fGPlR4tJNRNtW5i5sQ6BIc7nd8AZ0SPHQeHN0IfO5_Se4MDo_tWcPB5ZqFslVhcmFu4C-Ac2I5vg8RyQ7_c2jReKMglpQ9w8oCOkg"/>
+</div>
+<p class="text-slate-900 dark:text-slate-50 font-medium px-1">Mobile Responsiveness</p>
+</div>
+<div class="flex flex-col gap-4">
+<div class="bg-slate-100 dark:bg-slate-800 rounded-xl overflow-hidden aspect-[4/3] border border-slate-200 dark:border-slate-700 group cursor-zoom-in">
+<img alt="Detailed view of the analytics component and charts" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBM8wDs_jOX390H81srdz3yBk63M-WegLeCVopOHYHyT7CVbt0g-H7NIDoYOX_O74dhX085AgDY0YjSdDr3jv4hTytE5lLlmQUbprjbGAbaZun3NYBOCzWcsN1ic-xxDXQVrfTQA_C7hbxqPPOxV-pAHOHVZj-uhpD9nPelPhz6UJDQOJ4e_GzvRi6wevSYaqA_m_vix5lvKC9y4Hr_eNS2fWV-4jeJF6KmK5E17P7PgdBBwTMo60H9Ym0ulTiCPykoqVnQzgA0gXk"/>
+</div>
+<p class="text-slate-900 dark:text-slate-50 font-medium px-1">Analytics Component</p>
+</div>
+<div class="md:col-span-2 flex flex-col gap-4">
+<div class="bg-slate-100 dark:bg-slate-800 rounded-xl overflow-hidden aspect-[21/9] border border-slate-200 dark:border-slate-700 group cursor-zoom-in">
+<img alt="Full style guide and design system components" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSmuk0Wh1zb1nzLq6kTt0lJ89jPhzWTF99JzD1iQIoPszBUI5g9-Hhl9s57xFdemgZ1yYYDhHfQUVzgdTf4Qw74FNjL2m4BKnT9fCCHjmtBGdFdEfDwgGbDv1ZYzq8c9eyOZx7RT8urQQcGV8kFrqJtnAWDzLxLCQUXfr-VT7d-UmkMR4QyAJofRd9WE7v16AdOOYWMAv5tnlBC6ULaFlb56XGs-2H0nwYPYvbsA32FEEdNipRu5-fn2UjW048UngOFhyuObp-j9c"/>
+</div>
+<p class="text-slate-900 dark:text-slate-50 font-medium px-1">Design System &amp; Component Library</p>
+</div>
+</div>
+</section>
+<!-- Next Project Footer -->
+<section class="w-full bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 py-20 px-4 md:px-10">
+<div class="max-w-[800px] mx-auto text-center flex flex-col items-center gap-6">
+<p class="text-slate-500 dark:text-slate-400 uppercase tracking-widest text-xs font-bold">Next Project</p>
+<a class="group flex flex-col items-center gap-4" href="#">
+<h2 class="text-4xl md:text-5xl font-black text-slate-900 dark:text-white group-hover:text-primary transition-colors">
+                            Eco-Friendly E-commerce App
+                        </h2>
+<div class="flex items-center gap-2 text-primary font-bold text-lg opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all duration-300">
+<span>View Case Study</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</a>
+</div>
+</section>
+</main>
+<footer class="bg-background-light dark:bg-background-dark py-8 text-center text-slate-500 dark:text-slate-400 text-sm border-t border-slate-200 dark:border-slate-800">
+<p>© 2025 John Andrei Portfolio. Built with minimalist principles.</p>
+</footer>
+</div>
+</body></html>

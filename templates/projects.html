@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Portfolio Gallery</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8", // Slightly off-white for less eye strain
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased text-[#111418] dark:text-white">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Navbar -->
+<header class="sticky top-0 z-50 w-full bg-white/80 dark:bg-[#101922]/90 backdrop-blur-md border-b border-[#f0f2f4] dark:border-[#2a3441]">
+<div class="flex items-center justify-between px-6 py-4 lg:px-20 max-w-[1400px] mx-auto">
+<div class="flex items-center gap-3">
+<div class="flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[28px] font-bold">design_services</span>
+</div>
+<h2 class="text-xl font-bold tracking-tight text-[#111418] dark:text-white">John Andrei</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium hover:text-primary transition-colors text-[#111418] dark:text-gray-200" href="../index.html">Home</a>
+<a class="text-sm font-medium hover:text-primary transition-colors text-[#111418] dark:text-gray-200" href="Aboutme.html">About Me</a>
+<a class="text-sm font-medium text-primary transition-colors text-[#111418] dark:text-gray-200" href="projects.html">Projects</a>
+<a class="text-sm font-medium hover:text-primary transition-colors text-[#111418] dark:text-gray-200" href="Contacts.html">Contact</a>
+</nav>
+<div class="flex items-center">
+<button class="hidden md:flex h-10 items-center justify-center rounded-lg bg-primary px-6 text-sm font-bold text-white transition-transform hover:scale-105 active:scale-95 shadow-lg shadow-primary/20">
+                        Let's Talk
+                    </button>
+<!-- Mobile Menu Icon -->
+<button class="md:hidden flex items-center justify-center text-[#111418] dark:text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Layout -->
+<main class="flex-1 w-full max-w-[1400px] mx-auto px-6 lg:px-20 py-10 flex flex-col gap-12">
+<!-- Hero Section -->
+<section class="@container">
+<div class="flex flex-col gap-6 md:flex-row md:items-end md:justify-between py-8">
+<div class="max-w-2xl">
+<h1 class="text-4xl md:text-6xl font-black leading-tight tracking-tight text-[#111418] dark:text-white mb-4">
+                            Selected Works <br/><span class="text-gray-400 dark:text-gray-500">2020 — 2024</span>
+</h1>
+<p class="text-lg text-[#617589] dark:text-gray-400 max-w-xl leading-relaxed">
+                            Crafting digital experiences with a focus on simplicity, usability, and modern aesthetics.
+                        </p>
+</div>
+<div class="hidden md:block">
+<span class="material-symbols-outlined text-6xl text-gray-200 dark:text-gray-700 animate-bounce">arrow_downward</span>
+</div>
+</div>
+<!-- Featured Hero Image -->
+<div class="w-full h-[400px] md:h-[500px] rounded-xl overflow-hidden relative group cursor-pointer">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Abstract minimalist architectural shapes in soft lighting" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCSVzdzCn7xNLEerC4E0iHP1a3SffkGClTo76ytcdmjfApO_o3tOAflOo1PeX_sisfNW6WjSEIzjldH2OIzSqC49uZ24_qxsOKOYRs5C0MzLO2MXDmzMxZP43cNxZ18ZK-AzxfYSk6a4Nq3EmiTwdd3uiIqwY78-rkTRIdzmUcySfUDT8zNKQw-SdVJKCnp3AWij1U-gJ3YI-zTb1ucntUufeNH1tOJyHV8zw92WLIXjKpQgv_j1fOq_xIFLsqU42uPyykcW8n71ro');">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-60"></div>
+<div class="absolute bottom-0 left-0 p-8 md:p-12">
+<span class="inline-block px-3 py-1 mb-3 text-xs font-bold tracking-wider text-white uppercase bg-white/20 backdrop-blur-md rounded-full border border-white/30">
+                            Featured Project
+                        </span>
+<h3 class="text-3xl font-bold text-white mb-2">Lumina Finance App</h3>
+<div class="flex items-center gap-2 text-white/80">
+<span>View Case Study</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Filter Chips -->
+<section class="flex flex-wrap items-center gap-3 pt-6 border-b border-[#f0f2f4] dark:border-[#2a3441] pb-6 sticky top-[72px] z-30 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm">
+<button class="flex h-9 items-center justify-center rounded-full bg-[#111418] dark:bg-white px-5 text-sm font-medium text-white dark:text-[#111418] transition-all">
+                    All Work
+                </button>
+<button class="flex h-9 items-center justify-center rounded-full bg-white dark:bg-[#1e2a36] border border-[#e5e7eb] dark:border-[#2a3441] px-5 text-sm font-medium text-[#617589] dark:text-gray-300 hover:border-primary hover:text-primary transition-all">
+                    UI/UX
+                </button>
+<button class="flex h-9 items-center justify-center rounded-full bg-white dark:bg-[#1e2a36] border border-[#e5e7eb] dark:border-[#2a3441] px-5 text-sm font-medium text-[#617589] dark:text-gray-300 hover:border-primary hover:text-primary transition-all">
+                    Branding
+                </button>
+<button class="flex h-9 items-center justify-center rounded-full bg-white dark:bg-[#1e2a36] border border-[#e5e7eb] dark:border-[#2a3441] px-5 text-sm font-medium text-[#617589] dark:text-gray-300 hover:border-primary hover:text-primary transition-all">
+                    Development
+                </button>
+<button class="flex h-9 items-center justify-center rounded-full bg-white dark:bg-[#1e2a36] border border-[#e5e7eb] dark:border-[#2a3441] px-5 text-sm font-medium text-[#617589] dark:text-gray-300 hover:border-primary hover:text-primary transition-all">
+                    Illustration
+                </button>
+</section>
+<!-- Projects Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
+<!-- Project Card 1 -->
+<div class="group flex flex-col gap-4 cursor-pointer">
+<div class="w-full aspect-[4/3] rounded-lg overflow-hidden relative bg-gray-100 dark:bg-[#1e2a36]">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Dashboard interface displaying financial data charts" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA-IihuhdXAp-_Ba8bHev-4Gz0iZk6CoqAtBF6kjvU6Y9kaQyz1-G5yhqR0hghhg_1EnorUpAF47FUsKycLFgXSQq4GLqp381UswEeBvX5xFuvPAsBlc_Tmg6nHY6WFWw6O8UMOZ06_Wwy3GtpIU3nqu9A8O-tKw3i3tlQG_smTMNxuanQrCVj4asQGmXtLl7FmP5lZ5FaWfS-aQTNd3xN5xYjuuDc5O8wSBl8Se2wBmvkRrCgChINJVZti3QMeLlCnVlZcLBMOJBE');">
+</div>
+<div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300 flex items-center justify-center opacity-0 group-hover:opacity-100">
+<div class="bg-white/90 dark:bg-black/80 backdrop-blur rounded-full p-3 shadow-lg transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+<span class="material-symbols-outlined text-primary dark:text-white">arrow_outward</span>
+</div>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-start">
+<h3 class="text-lg font-bold text-[#111418] dark:text-white group-hover:text-primary transition-colors">Fintech Dashboard</h3>
+<span class="text-xs font-medium text-[#617589] dark:text-gray-400 border border-[#e5e7eb] dark:border-[#2a3441] px-2 py-1 rounded">2023</span>
+</div>
+<p class="text-sm text-[#617589] dark:text-gray-400 mt-1">Product Design, UX Research</p>
+</div>
+</div>
+<!-- Project Card 2 -->
+<div class="group flex flex-col gap-4 cursor-pointer">
+<div class="w-full aspect-[4/3] rounded-lg overflow-hidden relative bg-gray-100 dark:bg-[#1e2a36]">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Modern minimalist furniture website homepage on laptop screen" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC9GSxK4yV5gGgNXIX_A3oN_Dp7gB1WEeQ4g7YjpglP8DG3ZKTSy9jVrMm72qbZ4WFU3VbsPkStSWCjZ_Oj5E0PmfqsFQmoSQtQRzjCqqDbXPab7yGJbRBkuFGmR0xE1TfJyOAXdpv9WLn7hk2e5aIm9MklFLk7jGIRU7c7dldEnMjtjCJube3Q8Wh4J3ywBIj_ayC1RqMIuEHuZLmxD9qTNjY5aQP2dETRPOsMHIu1eI2uatn7_ezk67XHIteCq8WnNvodYOKpxIE');">
+</div>
+<div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300 flex items-center justify-center opacity-0 group-hover:opacity-100">
+<div class="bg-white/90 dark:bg-black/80 backdrop-blur rounded-full p-3 shadow-lg transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+<span class="material-symbols-outlined text-primary dark:text-white">arrow_outward</span>
+</div>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-start">
+<h3 class="text-lg font-bold text-[#111418] dark:text-white group-hover:text-primary transition-colors">EcoTravel Platform</h3>
+<span class="text-xs font-medium text-[#617589] dark:text-gray-400 border border-[#e5e7eb] dark:border-[#2a3441] px-2 py-1 rounded">2023</span>
+</div>
+<p class="text-sm text-[#617589] dark:text-gray-400 mt-1">Web Development, UI Design</p>
+</div>
+</div>
+<!-- Project Card 3 -->
+<div class="group flex flex-col gap-4 cursor-pointer">
+<div class="w-full aspect-[4/3] rounded-lg overflow-hidden relative bg-gray-100 dark:bg-[#1e2a36]">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Brand identity guidelines book open on a table" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC3mERvQgIr0N9iGhsMLm9wzECQrZVD0euOdihSHzeo1nzroefErHtFTGzN2sGkE9EPQbj-JltkCh86rBdSwibiABHgWNFmWLTk681fc_XDy8Mfan4iaKKDAmPgv0PBihupOU5H886kHH7VFyK7AFhT4AqhlGhWI3ergVKYIZuA6zooes4iPwv0xK2qZNLUIknnk367FPCnfTS-UqTQTWK3-OblSHSnHbgaWPrLcNLbs_8Dkdll2g0FyHhtqJuocyTsxNZ3JGL-uRA');">
+</div>
+<div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300 flex items-center justify-center opacity-0 group-hover:opacity-100">
+<div class="bg-white/90 dark:bg-black/80 backdrop-blur rounded-full p-3 shadow-lg transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+<span class="material-symbols-outlined text-primary dark:text-white">arrow_outward</span>
+</div>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-start">
+<h3 class="text-lg font-bold text-[#111418] dark:text-white group-hover:text-primary transition-colors">Nordic Furniture</h3>
+<span class="text-xs font-medium text-[#617589] dark:text-gray-400 border border-[#e5e7eb] dark:border-[#2a3441] px-2 py-1 rounded">2022</span>
+</div>
+<p class="text-sm text-[#617589] dark:text-gray-400 mt-1">Branding, Visual Identity</p>
+</div>
+</div>
+<!-- Project Card 4 -->
+<div class="group flex flex-col gap-4 cursor-pointer">
+<div class="w-full aspect-[4/3] rounded-lg overflow-hidden relative bg-gray-100 dark:bg-[#1e2a36]">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Mobile fitness application screens showing workout stats" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCeuPidEjuf5Qe5BnEYZALPcTrYFVRRd5uceoEP3agcfbB8_3lhmGpNlePamDujJqTXYhzR5hApJOY7YOt69i0uw7C_GKxCy-63olPsdroPYjcW3pyqj8S4NgGuEhMhxIx8sNWCRLiA2rHO0RtyN6lI2Eg0JQeCrkH3hoa45vsGpBQVLOKeHE8c55LJ_WbkFrGuGLBkPbK3lApbCJ977AQIKudGkE0rtFvmUpt_CZNwADoXei4DGjyrV14hIYIH0_U_SYF3x40D6eM');">
+</div>
+<div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300 flex items-center justify-center opacity-0 group-hover:opacity-100">
+<div class="bg-white/90 dark:bg-black/80 backdrop-blur rounded-full p-3 shadow-lg transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+<span class="material-symbols-outlined text-primary dark:text-white">arrow_outward</span>
+</div>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-start">
+<h3 class="text-lg font-bold text-[#111418] dark:text-white group-hover:text-primary transition-colors">Pulse Health Tracker</h3>
+<span class="text-xs font-medium text-[#617589] dark:text-gray-400 border border-[#e5e7eb] dark:border-[#2a3441] px-2 py-1 rounded">2022</span>
+</div>
+<p class="text-sm text-[#617589] dark:text-gray-400 mt-1">Mobile App, Prototyping</p>
+</div>
+</div>
+<!-- Project Card 5 -->
+<div class="group flex flex-col gap-4 cursor-pointer">
+<div class="w-full aspect-[4/3] rounded-lg overflow-hidden relative bg-gray-100 dark:bg-[#1e2a36]">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Clean and modern coffee shop website landing page" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAa3fCfBQLYDNw41oODSA2o6PPBtGtlElU7OU-EcVvowQ6rhVRjPPv2_goJas3-WEzWVbQy4wZJ8ghd-iBDB9NAGimJ992U-gqG70cMrgp5XxTxotv8xenhFOpEIy5rgNsSadM45k2gJZi9qO4gZZuqa5zGbUqswtPXst-A8EGrSlrhNT__yxWwoqpZXJ-OVtcWttPOO4SFtSukRODMFhJxtOHJxFgC9ulWodLOOT53u05iOtrk6cZTtShz_3rk6xGJr29UeREPUOk');">
+</div>
+<div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300 flex items-center justify-center opacity-0 group-hover:opacity-100">
+<div class="bg-white/90 dark:bg-black/80 backdrop-blur rounded-full p-3 shadow-lg transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+<span class="material-symbols-outlined text-primary dark:text-white">arrow_outward</span>
+</div>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-start">
+<h3 class="text-lg font-bold text-[#111418] dark:text-white group-hover:text-primary transition-colors">Bean &amp; Brew Co.</h3>
+<span class="text-xs font-medium text-[#617589] dark:text-gray-400 border border-[#e5e7eb] dark:border-[#2a3441] px-2 py-1 rounded">2021</span>
+</div>
+<p class="text-sm text-[#617589] dark:text-gray-400 mt-1">Web Design, Photography</p>
+</div>
+</div>
+<!-- Project Card 6 -->
+<div class="group flex flex-col gap-4 cursor-pointer">
+<div class="w-full aspect-[4/3] rounded-lg overflow-hidden relative bg-gray-100 dark:bg-[#1e2a36]">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="People working together on a marketing strategy in a modern office" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBn1d0pJi-GDYb4fyJKz58VWU5eK2RCzamKw4GJxx-wFcD92LTuwl3rvV0Z8xIoQ_Q2uiyPtwe3brFqHf98EsXqFbTZjL-atGSAJbgIdkzHcIxugos4DsgUk_wIPpvQcGzIAr9XkpX0ol_lePYyvuS2EKw_iVes1ptvWpa2fS2v44aF_X9_JMZpf-J5Y0C4RGfScWif-KUTPazWZDSPfzS3k3vfgYXcgvfEjAh21z10BC5hPKj8mPP8UQEDp6ysb7AYhWGBai13XN8');">
+</div>
+<div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300 flex items-center justify-center opacity-0 group-hover:opacity-100">
+<div class="bg-white/90 dark:bg-black/80 backdrop-blur rounded-full p-3 shadow-lg transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+<span class="material-symbols-outlined text-primary dark:text-white">arrow_outward</span>
+</div>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-start">
+<h3 class="text-lg font-bold text-[#111418] dark:text-white group-hover:text-primary transition-colors">Agency Rebrand</h3>
+<span class="text-xs font-medium text-[#617589] dark:text-gray-400 border border-[#e5e7eb] dark:border-[#2a3441] px-2 py-1 rounded">2021</span>
+</div>
+<p class="text-sm text-[#617589] dark:text-gray-400 mt-1">Identity, Social Media</p>
+</div>
+</div>
+</section>
+<!-- Load More Button -->
+<div class="flex justify-center pt-8 pb-16">
+<a href="project_details.html">
+<button class="flex items-center justify-center gap-2 h-12 px-8 rounded-full bg-[#f0f2f4] dark:bg-[#1e2a36] text-[#111418] dark:text-white font-bold text-sm tracking-wide transition-all hover:bg-[#e2e5e9] dark:hover:bg-[#2a3848]">
+<span>Load More Projects</span>
+<span class="material-symbols-outlined text-sm">expand_more</span>
+</button>
+</a>
+
+</div>
+<!-- Footer -->
+<footer class="border-t border-[#f0f2f4] dark:border-[#2a3441] pt-12 pb-8">
+<div class="flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">design_services</span>
+<span class="font-bold text-[#111418] dark:text-white">John Andrei</span>
+</div>
+<div class="flex gap-6">
+<a class="text-[#617589] dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<span class="sr-only">Twitter</span>
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"></path></svg>
+</a>
+<a class="text-[#617589] dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<span class="sr-only">Instagram</span>
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+</a>
+<a class="text-[#617589] dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<span class="sr-only">LinkedIn</span>
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path></svg>
+</a>
+</div>
+</div>
+<div class="text-center md:text-left mt-6">
+<p class="text-sm text-[#617589] dark:text-gray-500">
+                        © 2025 John Andrei. All rights reserved.
+                    </p>
+</div>
+</footer>
+</main>
+</div>
+</body></html>

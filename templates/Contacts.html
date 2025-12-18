@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact - Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#111418] dark:text-white font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Navigation -->
+<header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#f0f2f4] dark:border-b-[#2a3441] px-10 py-3 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md">
+<div class="flex items-center gap-4 text-[#111418] dark:text-white">
+<div class="size-8 flex items-center justify-center bg-primary rounded-lg text-white">
+<span class="material-symbols-outlined text-[20px]">design_services</span>
+</div>
+<h2 class="text-[#111418] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Alex Design</h2>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<nav class="hidden md:flex items-center gap-9">
+<a class="text-[#111418] dark:text-gray-300 text-sm font-medium leading-normal hover:text-primary transition-colors" href="../index.html">Home</a>
+<a class="text-[#111418] dark:text-gray-300 text-sm font-medium leading-normal hover:text-primary transition-colors" href="Aboutme.html">About Me</a>
+<a class="text-[#111418] dark:text-gray-300 text-sm font-medium leading-normal hover:text-primary transition-colors" href="projects.html">Projects</a>
+<a class="text-primary text-sm font-medium leading-normal" href="Contacts.html">Contact</a>
+</nav>
+<button class="hidden sm:flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary hover:bg-primary/90 transition-colors text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Download CV</span>
+</button>
+<button class="md:hidden text-[#111418] dark:text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<!-- Main Layout -->
+<main class="layout-container flex h-full grow flex-col">
+<div class="px-5 md:px-20 lg:px-40 flex flex-1 justify-center py-10">
+<div class="layout-content-container flex flex-col max-w-[1200px] flex-1">
+<!-- Header Section -->
+<div class="flex flex-col gap-6 p-4 mb-8">
+<div class="flex flex-col gap-3 max-w-[800px]">
+<h1 class="text-[#111418] dark:text-white text-4xl md:text-5xl lg:text-6xl font-black leading-tight tracking-[-0.033em]">
+                                Let's work together
+                            </h1>
+<p class="text-[#617589] dark:text-gray-400 text-lg md:text-xl font-normal leading-relaxed max-w-[600px]">
+                                I'm currently available for freelance work and open to new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!
+                            </p>
+</div>
+</div>
+<!-- Content Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 p-4">
+<!-- Left Column: Contact Details -->
+<div class="lg:col-span-5 flex flex-col gap-10">
+<div>
+<h3 class="text-[#111418] dark:text-white text-xl font-bold leading-tight mb-6">Contact Details</h3>
+<div class="flex flex-col gap-4">
+<!-- Email Card -->
+<a class="group flex items-start gap-4 p-4 rounded-xl border border-[#dbe0e6] dark:border-[#2a3441] bg-white dark:bg-[#1a2632] hover:border-primary/50 transition-all shadow-sm hover:shadow-md" href="mailto:hello@alexdesign.com">
+<div class="text-[#111418] dark:text-white p-2 bg-background-light dark:bg-[#2a3441] rounded-lg group-hover:text-primary transition-colors">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div class="flex flex-col gap-1">
+<h4 class="text-[#111418] dark:text-white text-base font-bold leading-tight">Email</h4>
+<p class="text-[#617589] dark:text-gray-400 text-sm font-normal leading-normal group-hover:text-primary transition-colors">JohnAndreiMarqueses@gmail.com</p>
+</div>
+</a>
+<!-- Location Card -->
+<div class="flex items-start gap-4 p-4 rounded-xl border border-[#dbe0e6] dark:border-[#2a3441] bg-white dark:bg-[#1a2632] shadow-sm">
+<div class="text-[#111418] dark:text-white p-2 bg-background-light dark:bg-[#2a3441] rounded-lg">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div class="flex flex-col gap-1">
+<h4 class="text-[#111418] dark:text-white text-base font-bold leading-tight">Location</h4>
+<p class="text-[#617589] dark:text-gray-400 text-sm font-normal leading-normal">Santa Cruz, Laguna</p>
+</div>
+</div>
+<!-- Socials Card -->
+<div class="flex items-start gap-4 p-4 rounded-xl border border-[#dbe0e6] dark:border-[#2a3441] bg-white dark:bg-[#1a2632] shadow-sm">
+<div class="text-[#111418] dark:text-white p-2 bg-background-light dark:bg-[#2a3441] rounded-lg">
+<span class="material-symbols-outlined">public</span>
+</div>
+<div class="flex flex-col gap-1">
+<h4 class="text-[#111418] dark:text-white text-base font-bold leading-tight">Socials</h4>
+<div class="flex gap-4 mt-1">
+<a class="text-[#617589] dark:text-gray-400 hover:text-primary text-sm font-medium transition-colors" href="#">LinkedIn</a>
+<a class="text-[#617589] dark:text-gray-400 hover:text-primary text-sm font-medium transition-colors" href="#">GitHub</a>
+<a class="text-[#617589] dark:text-gray-400 hover:text-primary text-sm font-medium transition-colors" href="#">Behance</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Mini Map or Decor (Using abstract gradient as placeholder for map/image area) -->
+<div class="relative w-full h-48 rounded-xl overflow-hidden bg-gradient-to-br from-gray-100 to-gray-200 dark:from-[#1a2632] dark:to-[#101922] border border-[#dbe0e6] dark:border-[#2a3441] flex items-center justify-center">
+<span class="material-symbols-outlined text-4xl text-gray-300 dark:text-gray-600">map</span>
+<div class="absolute inset-0 bg-primary/5"></div>
+</div>
+</div>
+<!-- Right Column: Contact Form -->
+<div class="lg:col-span-7">
+<form class="flex flex-col gap-6 bg-white dark:bg-[#1a2632] p-6 md:p-8 rounded-2xl border border-[#dbe0e6] dark:border-[#2a3441] shadow-sm">
+<h3 class="text-[#111418] dark:text-white text-xl font-bold leading-tight">Send a Message</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<label class="flex flex-col flex-1">
+<p class="text-[#111418] dark:text-gray-200 text-sm font-medium leading-normal pb-2">Name</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#111418] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/20 border border-[#dbe0e6] dark:border-[#404b57] bg-background-light dark:bg-[#101922] focus:border-primary h-12 placeholder:text-[#617589] dark:placeholder:text-gray-500 px-4 text-base font-normal leading-normal transition-all" placeholder="John Doe" type="text"/>
+</label>
+<label class="flex flex-col flex-1">
+<p class="text-[#111418] dark:text-gray-200 text-sm font-medium leading-normal pb-2">Email</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#111418] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/20 border border-[#dbe0e6] dark:border-[#404b57] bg-background-light dark:bg-[#101922] focus:border-primary h-12 placeholder:text-[#617589] dark:placeholder:text-gray-500 px-4 text-base font-normal leading-normal transition-all" placeholder="john@example.com" type="email"/>
+</label>
+</div>
+<label class="flex flex-col flex-1">
+<p class="text-[#111418] dark:text-gray-200 text-sm font-medium leading-normal pb-2">Subject</p>
+<div class="relative">
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#111418] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/20 border border-[#dbe0e6] dark:border-[#404b57] bg-background-light dark:bg-[#101922] focus:border-primary h-12 placeholder:text-[#617589] dark:placeholder:text-gray-500 px-4 text-base font-normal leading-normal transition-all" placeholder="Project Inquiry" type="text"/>
+</div>
+</label>
+<label class="flex flex-col flex-1">
+<p class="text-[#111418] dark:text-gray-200 text-sm font-medium leading-normal pb-2">Message</p>
+<textarea class="form-textarea flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#111418] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/20 border border-[#dbe0e6] dark:border-[#404b57] bg-background-light dark:bg-[#101922] focus:border-primary min-h-[160px] placeholder:text-[#617589] dark:placeholder:text-gray-500 p-4 text-base font-normal leading-normal transition-all" placeholder="Tell me about your project..."></textarea>
+</label>
+<div class="flex items-center justify-between pt-2">
+<p class="text-xs text-[#617589] dark:text-gray-500 italic">* I promise not to spam you.</p>
+<button class="flex min-w-[140px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary hover:bg-primary/90 text-white text-base font-bold leading-normal tracking-[0.015em] transition-all transform active:scale-95 shadow-lg shadow-primary/20" type="button">
+<span class="mr-2">Send Message</span>
+<span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+</div>
+</form>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Simple Footer -->
+<footer class="flex justify-center py-8 border-t border-t-[#f0f2f4] dark:border-t-[#2a3441] mt-auto">
+<p class="text-[#617589] dark:text-gray-500 text-sm">© 2025 John Andrei. All rights reserved.</p>
+</footer>
+</div>
+</body></html>
